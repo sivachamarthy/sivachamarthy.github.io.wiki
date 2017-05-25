@@ -1,0 +1,1 @@
+# Customer Relationship Management should be the core for any modern business where we have multiple service providers providing identical products.
